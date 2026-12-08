@@ -1,0 +1,297 @@
+
+/* GENERAL DESIGN */
+body {
+    background-color: #050A12;
+    background-image:
+        radial-gradient(circle at top left, #123D68, transparent 45%),
+        radial-gradient(circle at bottom right, #102C4A, transparent 45%),
+        linear-gradient(135deg, #080F1D, #02050A);
+    color: white;
+    font-family: "Segoe UI", Arial, sans-serif;
+    margin: 0;
+}
+
+/* HEADER */
+header {
+    text-align: center;
+    padding: 30px;
+}
+
+header h1 {
+    color: #45B5FF;
+    font-size: 36px;
+    letter-spacing: 3px;
+}
+
+header p {
+    color: white;
+    font-size: 16px;
+}
+
+/* NAVIGATION */
+nav {
+    text-align: center;
+    padding: 18px;
+    background-color: #0B1728;
+    border-top: 1px solid #203B59;
+    border-bottom: 1px solid #203B59;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    margin: 15px;
+    font-size: 15px;
+}
+
+nav a:hover {
+    color: #45B5FF;
+}
+
+/* MAIN CONTENT */
+main {
+    width: 80%;
+    margin: 35px auto;
+}
+
+section {
+    background-color: #101D30;
+    padding: 30px;
+    margin-bottom: 22px;
+    border: 1px solid #203B59;
+    border-radius: 14px;
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.3);
+}
+
+section h2 {
+    color: #45B5FF;
+    font-size: 25px;
+}
+
+section h3 {
+    color: white;
+}
+
+section p {
+    line-height: 1.8;
+    color: #E0EAF5;
+    font-size: 16px;
+}
+
+/* HOMEPAGE */
+.home {
+    background: linear-gradient(135deg, #122B46, #0B1728);
+    text-align: center;
+    padding: 65px 35px;
+    border-radius: 18px;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.4);
+}
+
+.home h2 {
+    color: white;
+    font-size: 32px;
+}
+
+.home a {
+    display: inline-block;
+    background: linear-gradient(135deg, #1688D0, #075A9B);
+    color: white;
+    padding: 13px 23px;
+    text-decoration: none;
+    margin-top: 15px;
+    border-radius: 8px;
+}
+
+.home a:hover {
+    background: #45B5FF;
+}
+
+/* PIXEL DECORATIONS */
+.pixel-side {
+    position: fixed;
+    top: 150px;
+    display: flex;
+    flex-direction: column;
+    gap: 18px;
+    z-index: 0;
+    pointer-events: none;
+}
+
+.pixel-left {
+    left: 20px;
+}
+
+.pixel-right {
+    right: 20px;
+}
+
+.pixel-side span {
+    display: block;
+    width: 13px;
+    height: 13px;
+    background: linear-gradient(135deg, #66C7FF, #0877BD);
+    border: 1px solid #8AD7FF;
+    box-shadow: 3px 3px 0 #064477, 5px 5px 8px rgba(0, 0, 0, 0.6);
+}
+
+.pixel-side span:nth-child(even) {
+    background: linear-gradient(135deg, #FFFFFF, #8CAFCB);
+    border-color: white;
+    box-shadow: 3px 3px 0 #536D85, 5px 5px 8px rgba(0, 0, 0, 0.6);
+}
+
+/* KEEP CONTENT ABOVE PIXELS */
+header, nav, main, footer {
+    position: relative;
+    z-index: 1;
+}
+
+/* GENERAL IMAGES */
+.topic-image {
+    display: block;
+    width: 100%;
+    max-width: 650px;
+    height: auto;
+    margin: 25px auto;
+    padding: 4px;
+    border: 1px solid white;
+    border-radius: 10px;
+}
+
+/* HACKING SECTION */
+.hacking-layout {
+    display: flex;
+    align-items: flex-start;
+    gap: 25px;
+}
+
+.hacking-info {
+    flex: 1;
+}
+
+.hacking-info p {
+    line-height: 1.8;
+}
+
+.hacking-images {
+    width: 40%;
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+
+.hacking-images img {
+    width: 100%;
+    height: auto;
+    padding: 4px;
+    border: 1px solid white;
+    border-radius: 10px;
+}
+
+/* COMMON ONLINE THREATS */
+.threats-section {
+    padding: 30px;
+}
+
+.threat-item {
+    display: flex;
+    align-items: center;
+    gap: 30px;
+    margin-top: 30px;
+    padding-bottom: 25px;
+    border-bottom: 1px solid #203B59;
+}
+
+.threat-item img {
+    width: 2in;
+    height: 2in;
+    object-fit: cover;
+    flex-shrink: 0;
+    border: 1px solid white;
+    border-radius: 8px;
+    padding: 3px;
+}
+
+.threat-info {
+    flex: 1;
+}
+
+.threat-info h3 {
+    color: #45B5FF;
+    margin-top: 0;
+    font-size: 20px;
+}
+
+.threat-info p {
+    color: #E0EAF5;
+    line-height: 1.8;
+    font-size: 15px;
+}
+
+/* FOOTER */
+footer {
+    background-color: #050A12;
+    color: white;
+    text-align: center;
+    padding: 20px;
+    border-top: 1px solid #203B59;
+}
+
+/* MOBILE RESPONSIVENESS */
+@media (max-width: 700px) {
+
+    main {
+        width: 90%;
+    }
+
+    .pixel-side {
+        display: none;
+    }
+
+    nav a {
+        margin: 6px;
+    }
+
+    .home h2 {
+        font-size: 25px;
+    }
+
+    .hacking-layout {
+        flex-direction: column;
+    }
+
+    .hacking-images {
+        width: 100%;
+    }
+
+    .threat-item {
+        flex-direction: column;
+        align-items: flex-start;
+    }
+
+    .threat-item img {
+        width: 2in;
+        height: 2in;
+
+        .social-links {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 25px;
+    margin-top: 15px;
+}
+
+.social-links a {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    color: white;
+    text-decoration: none;
+    font-size: 14px;
+}
+
+.social-links a:hover {
+    color: #45B5FF;
+}
+    }
+}
